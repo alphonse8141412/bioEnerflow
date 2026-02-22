@@ -36,10 +36,10 @@ const DashboardCharts = () => {
     <div className="grid grid-cols-1 lg:grid-cols-2 gap-4">
       {/* Temperature Chart */}
       <div className="card-dashboard animate-fade-in" style={{ animationDelay: "320ms" }}>
-        <h3 className="text-sm font-semibold text-foreground mb-1">
+        <h3 className="text-base font-semibold text-foreground mb-1">
           Évolution Température (3 jours)
         </h3>
-        <p className="text-xs text-muted-foreground mb-4">Entrepôt Oignon · Entrepôt Patate</p>
+        <p className="text-sm text-muted-foreground mb-4">Entrepôt Oignon · Entrepôt Patate</p>
         <div className="h-56">
           <ResponsiveContainer width="100%" height="100%">
             <AreaChart data={tempData}>
@@ -54,16 +54,16 @@ const DashboardCharts = () => {
                 </linearGradient>
               </defs>
               <CartesianGrid strokeDasharray="3 3" stroke="hsl(140,10%,90%)" />
-              <XAxis dataKey="time" tick={{ fontSize: 11 }} stroke="hsl(160,5%,50%)" />
-              <YAxis tick={{ fontSize: 11 }} stroke="hsl(160,5%,50%)" unit="°C" />
+              <XAxis dataKey="time" tick={{ fontSize: 14 }} stroke="hsl(160,5%,50%)" />
+              <YAxis tick={{ fontSize: 14 }} stroke="hsl(160,5%,50%)" unit="°C" />
               <Tooltip
                 contentStyle={{
                   borderRadius: "8px",
                   border: "1px solid hsl(140,10%,90%)",
-                  fontSize: "12px",
+                  fontSize: "14px",
                 }}
               />
-              <Legend iconType="circle" wrapperStyle={{ fontSize: "12px" }} />
+              <Legend iconType="circle" wrapperStyle={{ fontSize: "14px" }} />
               <Area
                 type="monotone"
                 dataKey="oignon"
@@ -87,24 +87,24 @@ const DashboardCharts = () => {
 
       {/* Energy Chart */}
       <div className="card-dashboard animate-fade-in" style={{ animationDelay: "400ms" }}>
-        <h3 className="text-sm font-semibold text-foreground mb-1">
+        <h3 className="text-base font-semibold text-foreground mb-1">
           Production & Consommation Énergie
         </h3>
-        <p className="text-xs text-muted-foreground mb-4">Recommandations IA</p>
+        <p className="text-sm text-muted-foreground mb-4">Recommandations IA</p>
         <div className="h-56">
           <ResponsiveContainer width="100%" height="100%">
             <BarChart data={energyData}>
               <CartesianGrid strokeDasharray="3 3" stroke="hsl(140,10%,90%)" />
-              <XAxis dataKey="day" tick={{ fontSize: 11 }} stroke="hsl(160,5%,50%)" />
-              <YAxis tick={{ fontSize: 11 }} stroke="hsl(160,5%,50%)" unit=" kW" />
+              <XAxis dataKey="day" tick={{ fontSize: 14 }} stroke="hsl(160,5%,50%)" />
+              <YAxis tick={{ fontSize: 14 }} stroke="hsl(160,5%,50%)" unit=" kW" />
               <Tooltip
                 contentStyle={{
                   borderRadius: "8px",
                   border: "1px solid hsl(140,10%,90%)",
-                  fontSize: "12px",
+                  fontSize: "14px",
                 }}
               />
-              <Legend iconType="circle" wrapperStyle={{ fontSize: "12px" }} />
+              <Legend iconType="circle" wrapperStyle={{ fontSize: "14px" }} />
               <Bar
                 dataKey="production"
                 fill="hsl(145, 63%, 42%)"
