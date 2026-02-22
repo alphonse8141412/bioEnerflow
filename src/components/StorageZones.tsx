@@ -49,28 +49,28 @@ const StorageZones = () => {
 
             <div className="grid grid-cols-3 gap-3 mb-4">
               <div className="text-center">
-                <div className="flex items-center justify-center gap-1 mb-1">
-                  <Thermometer className="w-3.5 h-3.5 text-primary" />
-                  <span className="text-xs text-muted-foreground">Tm</span>
+                <div className="flex items-center justify-center gap-1.5 mb-1.5">
+                  <Thermometer className="w-4.5 h-4.5 text-primary" />
+                  <span className="text-sm text-muted-foreground">Tm</span>
                 </div>
-                <p className="text-lg font-bold text-foreground">{zone.temp}</p>
-                <p className="text-xs text-muted-foreground">{zone.tempLabel}</p>
+                <p className="text-2xl font-bold text-foreground">{zone.temp}</p>
+                <p className="text-sm text-muted-foreground mt-0.5">{zone.tempLabel}</p>
               </div>
               <div className="text-center">
-                <div className="flex items-center justify-center gap-1 mb-1">
-                  <Droplets className="w-3.5 h-3.5 text-primary" />
-                  <span className="text-xs text-muted-foreground">Humidité</span>
+                <div className="flex items-center justify-center gap-1.5 mb-1.5">
+                  <Droplets className="w-4.5 h-4.5 text-primary" />
+                  <span className="text-sm text-muted-foreground">Humidité</span>
                 </div>
-                <p className="text-lg font-bold text-foreground">{zone.humidity}</p>
-                <p className="text-xs text-muted-foreground">{zone.humidityLabel}</p>
+                <p className="text-2xl font-bold text-foreground">{zone.humidity}</p>
+                <p className="text-sm text-muted-foreground mt-0.5">{zone.humidityLabel}</p>
               </div>
               <div className="text-center">
-                <div className="flex items-center justify-center gap-1 mb-1">
-                  <Eye className="w-3.5 h-3.5 text-accent" />
-                  <span className="text-xs text-muted-foreground">Threshold</span>
+                <div className="flex items-center justify-center gap-1.5 mb-1.5">
+                  <Eye className="w-4.5 h-4.5 text-accent" />
+                  <span className="text-sm text-muted-foreground">Threshold</span>
                 </div>
-                <p className="text-lg font-bold text-foreground">{zone.threshold}</p>
-                <p className="text-xs text-muted-foreground">{zone.thresholdLabel}</p>
+                <p className="text-2xl font-bold text-foreground">{zone.threshold}</p>
+                <p className="text-sm text-muted-foreground mt-0.5">{zone.thresholdLabel}</p>
               </div>
             </div>
 
