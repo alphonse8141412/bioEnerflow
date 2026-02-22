@@ -1,4 +1,4 @@
-import { AlertTriangle, AlertCircle, RefreshCw } from "lucide-react";
+import { AlertTriangle, AlertCircle, RefreshCw, Wind } from "lucide-react";
 
 const AlertsSection = () => {
   return (
@@ -32,6 +32,23 @@ const AlertsSection = () => {
           </p>
         </div>
         <button className="flex items-center gap-1.5 px-3 py-1.5 rounded-lg border border-accent text-accent text-sm font-medium hover:bg-accent/10 transition-colors shrink-0">
+          <RefreshCw className="w-4 h-4" />
+          Résoudre
+        </button>
+      </div>
+
+      {/* Gas Level */}
+      <div className="flex items-center gap-4 p-4 rounded-xl bg-orange-500/10 border border-orange-500/20">
+        <div className="w-10 h-10 rounded-lg bg-orange-500/20 flex items-center justify-center shrink-0">
+          <Wind className="w-5 h-5 text-orange-500" />
+        </div>
+        <div className="flex-1 min-w-0">
+          <p className="text-base font-semibold text-orange-500">Alertes Niveaux de Gaz</p>
+          <p className="text-sm text-foreground/70 mt-0.5">
+            Concentration CO₂ élevée&thinsp;·&thinsp;Ventilation insuffisante Zone 2
+          </p>
+        </div>
+        <button className="flex items-center gap-1.5 px-3 py-1.5 rounded-lg border border-orange-500 text-orange-500 text-sm font-medium hover:bg-orange-500/10 transition-colors shrink-0">
           <RefreshCw className="w-4 h-4" />
           Résoudre
         </button>
