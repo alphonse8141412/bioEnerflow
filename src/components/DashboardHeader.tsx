@@ -1,32 +1,48 @@
-import { Sun, Plus, Menu } from "lucide-react";
+import { Sun, Brain, LogIn } from "lucide-react";
+import { useNavigate } from "react-router-dom";
 
 interface DashboardHeaderProps {
   onToggleSidebar?: () => void;
 }
 
 const DashboardHeader = ({ onToggleSidebar }: DashboardHeaderProps) => {
+  const navigate = useNavigate();
   return (
-    <header className="flex items-center justify-between px-6 py-4 bg-card border-b border-border">
-      <div className="flex items-center gap-3">
-        <button onClick={onToggleSidebar} className="lg:hidden p-2 rounded-lg hover:bg-muted">
-          <Menu className="w-5 h-5" />
-        </button>
-        <div>
-          <h1 className="text-xl font-bold text-foreground">Ferme Diallo</h1>
-          <p className="text-xs text-muted-foreground">Toussart 2012 2V22</p>
-        </div>
-      </div>
+    <header className="flex items-center justify-between px-3 lg:px-6 py-2 lg:py-4 bg-card border-b border-border">
 
-      <div className="flex items-center gap-3">
-        <button className="hidden sm:flex items-center gap-2 px-4 py-2 rounded-lg border border-border bg-card text-foreground text-sm font-medium hover:bg-muted transition-colors">
+      {/* Logo gauche — grand et bien visible */}
+      <img
+        src="/logo-bioenerflow.jpeg"
+        alt="BioEnerflow"
+        style={{ height:"48px", width:"auto", maxWidth:"140px", borderRadius:"10px", objectFit:"contain" }}
+      />
+
+      {/* Boutons droite */}
+      <div className="flex items-center gap-1.5">
+
+        {/* Energie Solaire — desktop seulement */}
+        <button className="hidden lg:flex items-center gap-2 px-4 py-2 rounded-lg border border-border bg-card text-foreground text-sm font-medium hover:bg-muted transition-colors">
           <Sun className="w-4 h-4 text-accent" />
-          Énergie Solaire
+          <span>Énergie Solaire</span>
         </button>
-        <button className="flex items-center gap-2 px-4 py-2 rounded-lg bg-primary text-primary-foreground text-sm font-medium hover:opacity-90 transition-opacity">
-          <Plus className="w-4 h-4" />
-          <span className="hidden sm:inline">Ajouter Chambre Froide</span>
-          <span className="sm:hidden">Ajouter</span>
+
+        {/* BioPredict — icone seule sur mobile */}
+        <button className="flex items-center justify-center gap-1.5 px-2 lg:px-4 py-2 rounded-lg border border-primary bg-primary/10 text-primary font-bold hover:bg-primary/20 transition-colors">
+          <Brain className="w-5 h-5" />
+          <span className="hidden lg:inline text-sm">BioPredict</span>
         </button>
+
+        {/* Connexion — icone seule sur mobile */}
+        <button onClick={() => navigate("/login")}
+          className="flex items-center justify-center gap-1.5 px-2 lg:px-4 py-2 rounded-lg border-2 border-primary text-primary font-bold hover:bg-primary hover:text-primary-foreground transition-colors">
+          <LogIn className="w-5 h-5" />
+          <span className="hidden lg:inline text-sm">Connexion</span>
+        </button>
+
+        {/* Cercle BE */}
+        <div className="w-9 h-9 rounded-full bg-primary flex items-center justify-center text-xs font-bold text-primary-foreground cursor-pointer hover:opacity-90 transition-opacity flex-shrink-0">
+          BE
+        </div>
       </div>
     </header>
   );
